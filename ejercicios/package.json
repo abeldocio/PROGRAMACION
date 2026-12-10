@@ -1,0 +1,17 @@
+{
+  "name": "ejercicios_cortos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ejercicio_01.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {}
+}
