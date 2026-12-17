@@ -15,15 +15,12 @@ function reducirSecuencia(num){
     for(let x=0;x<num.length;x++){
         resultado[x]=num[x];
     }
-
     for(let x=0;x<resultado.length-1;x++){
         let numActual=resultado[x];
         let numSig=resultado[x+1];
         if(numActual==numSig){
             resultado[x]=numActual+numSig;
-            x--;
-        }else{
-            resultado[x]=numActual;
+            x=0;
         }
     }
     console.log("ORIGINAL:",num);
