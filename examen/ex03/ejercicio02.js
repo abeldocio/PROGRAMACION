@@ -20,6 +20,7 @@ function reducirSecuencia(num){
         let numSig=resultado[x+1];
         if(numActual==numSig){
             resultado[x]=numActual+numSig;
+            resultado.splice(x+1,1);
             x=0;
         }
     }
