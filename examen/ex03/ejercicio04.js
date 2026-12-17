@@ -24,8 +24,8 @@ function invertirPalabras(texto){
                 control_secuencia=1;
             }
         }
-        if(control_secuencia==1){
-            resultado=resultado[x]+letraActual;
+        if(control_secuencia==0){
+            resultado=resultado+letraActual;
         }
     }
     console.log("ORIGINAL:",texto);
