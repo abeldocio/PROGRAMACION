@@ -13,21 +13,29 @@ let cadena=prompt("INTRODUCE UNA CADENA: ");
 
 function invertirPalabras(texto){
     let resultado="";
+    let invertida="";
     let mayusculas="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     let minusculas="abcdefghijklmnopqrstuvwxyz";
+
     for(let x=0;x<texto.length;x++){
         let letraActual=texto[x];
         let control_secuencia=0;
+
         for(let y=0;y<mayusculas.length;y++){
             if((letraActual==mayusculas[y])||(letraActual==minusculas[y])){
-                resultado=letraActual+resultado;
+                invertida=letraActual+invertida;
                 control_secuencia=1;
+                break;
             }
         }
         if(control_secuencia==0){
-            resultado=resultado+letraActual;
+            resultado=resultado+invertida+letraActual;
+            invertida="";
         }
     }
+
+    resultado=resultado+invertida;
+
     console.log("ORIGINAL:",texto);
     console.log("MODIFICADO:",resultado);
 }
